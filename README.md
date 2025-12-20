@@ -22,7 +22,7 @@ tomatoLeafDiseasePrediction/
 
 ## ⚙️ Installation & Setup
 1️⃣ Clone the repository  
-git clone https://github.com/div-069/tomatoLeafDiseasePrediction.git  
+git clone https://github.com/Rishithakur337/tomatoLeafDiseasePrediction.git 
 cd tomatoLeafDiseasePrediction  
 
 2️⃣ Create & activate a virtual environment  
@@ -39,12 +39,6 @@ Place your trained model file `tomato_model.h5` in the project root directory. T
 Dataset structure example:  
 train → Bacterial_spot, Early_blight, Healthy, etc.  
 test/val → Bacterial_spot, Early_blight, Healthy, etc.  
-
-## 🚀 Run the Application
-1️⃣ Start the Flask server  
-python app.py  
-2️⃣ Open your browser and go to http://127.0.0.1:5000/  
-3️⃣ Upload a tomato leaf image — the app predicts the disease class and confidence score.
 
 ## 🔍 Model Evaluation
 Before launching the app, `app.py` automatically runs `evaluate_model()` which:  
@@ -77,3 +71,5 @@ GitHub: [Rishithakur337](https://github.com/Rishithakur337)
 
 ## 🧾 License
 This project is licensed under the MIT License. Feel free to use, modify, and distribute it.
+
+
